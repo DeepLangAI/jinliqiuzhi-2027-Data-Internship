@@ -45,7 +45,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 多比特信息 | 数据分析师实习生 | 武汉 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1210308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 多比特信息 | 数据分析师实习生 | 武汉 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 字节跳动 | 数据科学实习生 - TikTok Shop | 北京、上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208821.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 字节跳动 | 商家分析实习生 - 抖音电商 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 字节跳动 | 数据科学（搜推）实习生 - TikTok Shop | 北京、上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208833.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
@@ -64,7 +64,7 @@
 | 百度 | 数据分析实习生（J107838） | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195442.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 阶跃星辰 | Data Scientist实习生 | — | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1209771.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 好未来集团 | 数据分析实习生 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| Amer Sports | 数据分析实习生 | 上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1183951.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| Amer Sports | 数据分析实习生 | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1183951.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 滴滴 | 日常实习-数据分析实习生-网约车-MJ020957 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189497.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 抖音集团 | 数据分析实习生 - 财经业务 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1184852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 佛瑞亚 | 上海实习-HHQ-数据分析 | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184081.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
@@ -72,19 +72,19 @@
 | 哔哩哔哩 | 数据分析实习生（游戏方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 中国平安 | 数据分析实习生 | 深圳 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1177138.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 滴滴 | 数据分析实习生（国际化）-MJ020900 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1174407.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 快手 | 数据分析实习生（消费）-【主站】 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1173998.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 快手 | 数据分析实习生（消费）-【主站】 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173998.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 快手 | 数据分析实习生（推荐策略方向）-【主站】 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 特斯拉 | 资源规划实习生-大连 | 大连 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 快手 | 日用行业分析实习生-【电商】 | 杭州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167240.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 滴滴 | 商业分析实习生(MJ020864) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 特斯拉 | 资源规划实习生-大连 | 大连 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 快手 | 日用行业分析实习生-【电商】 | 杭州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167240.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 滴滴 | 商业分析实习生(MJ020864) | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | ABB | AI Agent Intern-Data Analysis | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 快手 | 数据分析实习生（商城方向）-【电商】 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1163615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 快手 | 数据分析实习生（商城方向）-【电商】 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 吉利汽车集团 | 数据洞察实习生 | 宁波 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1156809.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 吉利控股集团 | 数据洞察实习生 | 宁波 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1156635.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 吉利汽车 | 数据洞察实习生 | 宁波 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1156618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 百度 | 数据分析实习生（J107485） | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 转转集团 | 数据分析专员(J14916) | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154252.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
-| 转转 | 数据分析专员(J14916) | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154251.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 转转集团 | 数据分析专员(J14916) | 北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154252.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
+| 转转 | 数据分析专员(J14916) | 北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154251.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | Tencent | WeChat - Data & AI Analytics Intern 108390 | 信阳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1155680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | Tencent | Data & AI Analytics Intern 108391 | 信阳 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1155678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
 | 百度 | 数据分析实习生（J107382） | 北京 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1148148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88) |
@@ -114,12 +114,12 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 斯堪尼亚 | Fault Analysis Intern | 南通 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1209865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 斯堪尼亚 | Fault Analysis Intern | 南通 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 原力灵机 | Data Infra 实习生 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 智谱AI | 数据Infra实习 | — | 2026-12-12 | — | [投递](https://jinliqiuzhi.com/jobs/1205531.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 智谱AI | 数据Infra实习 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205531.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 星尘智能 | Data Infra实习生 | — | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197355.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 | 上海人工智能实验室 | 【实习】AI 数据分析实习生-数据平台中心 | 上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193209.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
-| 宝洁 | Data Engineer Intern | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
+| 宝洁 | Data Engineer Intern | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91) |
 
 ## 数据采集
 
@@ -130,7 +130,7 @@
 | 北京京东方智驭科技 | 【2027实习生】数据采集实习生（合肥）(J54877) | 合肥 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1203582.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
 | 当虹科技 | 数据标注实习生(J10567) | 杭州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203580.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
 | 均胜电子 | 【Intern】数据采集实习生（机器人方向） | — | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192808.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
-| 当虹科技 | 素材采集及标注实习生(J10643) | 杭州 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1151097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
+| 当虹科技 | 素材采集及标注实习生(J10643) | 杭州 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1151097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86) |
 
 ## 数据仓库
 
@@ -146,8 +146,8 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 阶跃星辰 | 数据采集实习工程师（爬虫方向） | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 阶跃星辰 | 数据开发实习生（爬虫方向） | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 阶跃星辰 | 数据采集实习工程师（爬虫方向） | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1189981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 阶跃星辰 | 数据开发实习生（爬虫方向） | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1189987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## ETL工程师
 
