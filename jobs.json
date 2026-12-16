@@ -1,0 +1,4906 @@
+{
+  "updated": "2026-12-16",
+  "from": "2026-11-17",
+  "jobs": [
+    {
+      "id": 1210308,
+      "title": "数据分析师实习生",
+      "company": "多比特信息",
+      "brand": "多比特信息",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jfO9M3VwpRy44iq0ars8TR.svg",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/wedobest/46167#/job/26b674e7-9ed3-4667-b026-acbe75562f80",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "数据科学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "2027届毕业，可以全职实习，表现优秀有转正机会。",
+      "major_requirement": "学历与专业：统招本科及以上学历，数学、统计学、计算机、数据科学、信息管理、经济学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "多表关联",
+        "数据提取与清洗",
+        "Python",
+        "R",
+        "Pandas",
+        "NumPy",
+        "概率论与数理统计基础",
+        "A/B 测试",
+        "假设检验",
+        "归因分析",
+        "问题拆解能力",
+        "业务洞察力"
+      ],
+      "posted_at": "2026-12-15T09:39:05",
+      "first_seen_at": "2026-12-15T20:57:13.548531",
+      "last_seen_at": "2026-12-15T21:27:45.652273"
+    },
+    {
+      "id": 1209865,
+      "title": "Fault Analysis Intern",
+      "company": "斯堪尼亚",
+      "brand": "斯堪尼亚",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2FVL1Y2on65k4Ezfs73KRgfb.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/scania/151606#/job/858d4d0e-0921-45a6-ac7b-1a097c1d1724",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数据科学",
+        "车辆工程",
+        "软件工程",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "教育背景：车辆工程、汽车电子、软件工程、数据科学或相关专业在校本科生 / 研究生等",
+      "major_requirement": "车辆工程、汽车电子、软件工程、数据科学或相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据处理逻辑思维",
+        "信号、日志及测试数据的基本含义",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-12-15T08:10:09",
+      "first_seen_at": "2026-12-15T20:28:43.565349",
+      "last_seen_at": "2026-12-15T20:29:40.612840"
+    },
+    {
+      "id": 1209501,
+      "title": "具身数据采集实习生",
+      "company": "北京人形机器人创新中心有限公司",
+      "brand": "北京人形机器人创新中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3tZa8O1BEGw11iv5DJca2mD.ico",
+      "company_tags": [],
+      "url": "https://zitd5je6f7j.jobs.feishu.cn/528096/position/7719450125420448036/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础的电脑操作能力"
+      ],
+      "posted_at": "2026-12-15T00:54:09.046000",
+      "first_seen_at": "2026-12-15T19:39:37.597053",
+      "last_seen_at": "2026-12-15T19:40:17.452054"
+    },
+    {
+      "id": 1208821,
+      "title": "数据科学实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719415401504704773/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，计算机、统计、数学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "脚本语言",
+        "常用数据统计和分析方法",
+        "业务解读能力"
+      ],
+      "posted_at": "2026-12-14T22:34:37.851000",
+      "first_seen_at": "2026-12-15T19:12:29.820189",
+      "last_seen_at": "2026-12-15T21:50:21.827572"
+    },
+    {
+      "id": 1208621,
+      "title": "Data Infra 实习生",
+      "company": "原力灵机",
+      "brand": "原力灵机",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1s9jHk3eW7SR28asju2HyN5s.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://dexmal-inc.jobs.feishu.cn/285572/position/7719407241720236329/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "自动化",
+        "机器人工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、软件工程、人工智能、自动化、机器人等相关专业在读（硕士或优秀本科生均可），实习时间充裕者优先；",
+      "major_requirement": "计算机、软件工程、人工智能、自动化、机器人等相关专业在读（硕士或优秀本科生均可），实习时间充裕者优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "codex/claude cude/antigravity",
+        "数据处理与自动化脚本",
+        "问题发现与排查能力",
+        "PyTorch",
+        "主流大模型推理/微调工具链（如 vLLM、HuggingFace 等）"
+      ],
+      "posted_at": "2026-12-14T22:08:42.021000",
+      "first_seen_at": "2026-12-15T19:07:51.310983",
+      "last_seen_at": "2026-12-15T22:00:44.233406"
+    },
+    {
+      "id": 1208831,
+      "title": "商家分析实习生 - 抖音电商",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719370827725474101/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，统计学、数学专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析",
+        "数据整理能力"
+      ],
+      "posted_at": "2026-12-14T19:43:20.092000",
+      "first_seen_at": "2026-12-15T19:12:29.820189",
+      "last_seen_at": "2026-12-15T21:49:17.101403"
+    },
+    {
+      "id": 1208833,
+      "title": "数据科学（搜推）实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719361788395309365/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，计算机、统计、数学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "常用数据统计和分析方法",
+        "业务解读能力"
+      ],
+      "posted_at": "2026-12-14T19:08:57.570000",
+      "first_seen_at": "2026-12-15T19:12:29.820189",
+      "last_seen_at": "2026-12-15T19:16:32.601999"
+    },
+    {
+      "id": 1208066,
+      "title": "Digital Solution Development Engineer",
+      "company": "HITACHI ENERGY JIANGSU HIGH VOLTAGE APPARATUS CO., LTD.",
+      "brand": "HITACHI ENERGY JIANGSU HIGH VOLTAGE APPARATUS CO., LTD.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Ey5693doEzE2mUxQY3HB3WS.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hitachienergy.zhiye.com/intern/detail?jobAdId=d4696a47-dac3-4223-88d4-953e218a0ce9",
+      "status": "open",
+      "cities": [
+        "宿迁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "宿迁"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Bachelor's degree or above in Computer Science, Software Engineering, Data Science, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "SQL",
+        "database development",
+        "data processing",
+        "automation programming",
+        "Power BI",
+        "data models",
+        "interactive dashboards",
+        "automated reports",
+        "analytical, problem-solving, and cross-functional communication skills"
+      ],
+      "posted_at": "2026-12-14T17:05:16.511799",
+      "first_seen_at": "2026-12-14T21:20:28.843324",
+      "last_seen_at": "2026-12-15T21:34:26.204264"
+    },
+    {
+      "id": 1207691,
+      "title": "日常实习-效率运营实习生-用户平台部【MJ021031】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/406e79f4-f04b-4599-a640-f8ce0fef165a",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届及以后在校生；\n本科及以上学历在读，统计学、数学、计算机、经济学等相关专业优先；",
+      "major_requirement": "本科及以上学历在读，统计学、数学、计算机、经济学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "多表关联查询与数据提取",
+        "Python（Pandas/Numpy/Matplotlib）或R",
+        "数据处理与可视化能力",
+        "Excel",
+        "数据透视表",
+        "常用函数"
+      ],
+      "posted_at": "2026-12-14T03:57:37",
+      "first_seen_at": "2026-12-14T20:58:36.327268",
+      "last_seen_at": "2026-12-15T19:41:15.703367"
+    },
+    {
+      "id": 1208454,
+      "title": "数采实习生",
+      "company": "曦诺未来",
+      "brand": "曦诺未来",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1usUfv3ptci42UihvUesgAc.png",
+      "company_tags": [],
+      "url": "https://xynovatech.zhiye.com/social/detail?jobAdId=660b93aa-cfeb-4074-b5f3-99be97ea005d",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机电技术教育",
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，专业不限；理工科、机电、自动化、电子相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电脑",
+        "填写表格",
+        "记录日志",
+        "管理文件"
+      ],
+      "posted_at": "2026-12-14T03:38:55",
+      "first_seen_at": "2026-12-14T22:36:31.813116",
+      "last_seen_at": "2026-12-15T22:32:46.665430"
+    },
+    {
+      "id": 1206987,
+      "title": "具身数据质检标注实习生",
+      "company": "北京人形机器人创新中心有限公司",
+      "brand": "北京人形机器人创新中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3tZa8O1BEGw11iv5DJca2mD.ico",
+      "company_tags": [],
+      "url": "https://zitd5je6f7j.jobs.feishu.cn/528096/position/7719086191492286729/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础电脑操作能力",
+        "标注工具使用"
+      ],
+      "posted_at": "2026-12-14T01:18:47.157000",
+      "first_seen_at": "2026-12-14T19:37:23.833614",
+      "last_seen_at": "2026-12-15T19:39:37.597053"
+    },
+    {
+      "id": 1208840,
+      "title": "抖音经营与数据分析实习生 - 抖音项目管理",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719046349144590645/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，数学、统计学、经济学、计算机等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "Excel和SQL进行数据分析"
+      ],
+      "posted_at": "2026-12-13T22:43:50.050000",
+      "first_seen_at": "2026-12-15T19:12:29.820189",
+      "last_seen_at": "2026-12-15T19:16:31.945131"
+    },
+    {
+      "id": 1206979,
+      "title": "智驾平台数据工程师-实习生",
+      "company": "德赛西威",
+      "brand": "德赛西威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yesv-desaysv.jobs.feishu.cn/884400/position/7718996456958626075/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "ETL工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息类",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "本科及以上在读，计算机、软件工程、自动化、电子信息等相关专业。",
+      "major_requirement": "计算机、软件工程、自动化、电子信息等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python 工程能力",
+        "多进程/并发",
+        "接口调用",
+        "基本性能调试",
+        "可维护、可测试的代码",
+        "模块设计与接口抽象",
+        "输入输出与配置项",
+        "复用、解耦、可测试性",
+        "大模型 API 调用",
+        "Prompt",
+        "工具调用",
+        "RAG 检索增强",
+        "Docker",
+        "Kubernetes Job",
+        "Airflow",
+        "DolphinScheduler",
+        "Ray",
+        "容器化部署",
+        "任务调度",
+        "日志排查"
+      ],
+      "posted_at": "2026-12-13T19:32:52.005000",
+      "first_seen_at": "2026-12-14T19:35:22.599010",
+      "last_seen_at": "2026-12-15T19:37:41.906238"
+    },
+    {
+      "id": 1207396,
+      "title": "医疗 AI 效果评测实习生（医学方向）（J107939）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/46a30465-5a87-4111-a654-0e559bf383ae",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "医学",
+        "基础医学",
+        "临床医学",
+        "预防医学",
+        "药学"
+      ],
+      "graduation_requirement": "临床医学、基础医学、预防医学、药学等医学相关专业，本科及以上学历在读，研究生优先",
+      "major_requirement": "临床医学、基础医学、预防医学、药学等医学相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "全科医学基础知识",
+        "常见病、慢性病、常见检验检查与常用药物的临床表述",
+        "文档撰写能力",
+        "Word、Excel 等办公软件"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T20:28:53.027173",
+      "last_seen_at": "2026-12-15T19:49:15.793567"
+    },
+    {
+      "id": 1206107,
+      "title": "数据分析实习生",
+      "company": "汽车之家",
+      "brand": "汽车之家",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.autohome.com.cn/campus-recruit-list.html",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科或硕士在读，专业不限",
+      "major_requirement": "本科或硕士在读，专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语六级",
+        "基础读写能力",
+        "Excel等办公软件",
+        "SQL"
+      ],
+      "posted_at": "2026-12-12T16:00:00",
+      "first_seen_at": "2026-12-13T19:53:06.969341",
+      "last_seen_at": "2026-12-15T19:43:17.358495"
+    },
+    {
+      "id": 1205531,
+      "title": "数据Infra实习",
+      "company": "智谱AI",
+      "brand": "智谱AI",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/zphz/148984#/job/4b00de1f-c5ae-415e-92a3-9cfe14f64cec",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027届或2028届毕业，本科及以上学历，计算机、软件工程等相关专业优先。\n每周可稳定实习5天，27届毕业季人选表现良好可提供实习转正机会。",
+      "major_requirement": "计算机、软件工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "编程能力",
+        "数据结构",
+        "算法基础",
+        "Linux 开发环境和常用工程工具",
+        "Spark、Ray、MaxCompute 等分布式计算框架",
+        "分布式任务执行原理",
+        "MySQL 等关系型数据库",
+        "数据库表设计",
+        "索引",
+        "事务",
+        "SQL 优化",
+        "常见数据存储格式及技术，如 Parquet、ORC、Hive、对象存储",
+        "数据 Pipeline 开发",
+        "任务调度",
+        "并发处理",
+        "性能优化"
+      ],
+      "posted_at": "2026-12-11T10:50:55",
+      "first_seen_at": "2026-12-11T21:42:56.504678",
+      "last_seen_at": "2026-12-15T20:48:21.241270"
+    },
+    {
+      "id": 1203582,
+      "title": "【2027实习生】数据采集实习生（合肥）(J54877)",
+      "company": "北京京东方智驭科技有限公司",
+      "brand": "北京京东方智驭科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://boe.zhiye.com/campus/detail?jobAdId=bae2d413-f653-4480-98bc-b62bbbffdf15",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "统计学",
+        "电子信息类",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "【2027实习生】数据采集实习生（合肥）(J54877)\n本科在校（大三、大四）",
+      "major_requirement": "理工科相关专业优先（如计算机、电子信息、自动化、统计学等）",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常用办公软件（Excel、Word等）",
+        "数据整理能力",
+        "计算机操作能力"
+      ],
+      "posted_at": "2026-12-11T02:14:20",
+      "first_seen_at": "2026-12-11T13:00:57.559904",
+      "last_seen_at": "2026-12-15T19:59:10.870118"
+    },
+    {
+      "id": 1203976,
+      "title": "商家产品数据科学实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7717896890398558469/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，计算机、统计、数学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "常用数据统计和分析方法"
+      ],
+      "posted_at": "2026-12-10T20:27:13.460000",
+      "first_seen_at": "2026-12-11T19:04:10.688174",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1205038,
+      "title": "决策支持实习生",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/23382",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "统计学"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，985院校优先，统计、数学、公共政策等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI工具",
+        "AI解决实际工作和生活问题的经验",
+        "数据分析",
+        "Excel",
+        "数据透视表、VLOOKUP 等函数"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T20:49:14.091576",
+      "last_seen_at": "2026-12-15T20:29:11.121796"
+    },
+    {
+      "id": 1204324,
+      "title": "数据处理实习生（自招）",
+      "company": "雄安人才服务有限公司",
+      "brand": "雄安人才服务",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230969936015525157",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "工商管理",
+        "市场营销",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "统计学、数学、工商管理、市场营销、人力资源管理等相关专业本科及以上在读学生",
+      "major_requirement": "统计学、数学、工商管理、市场营销、人力资源管理等相关专业本科及以上在读学生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据敏感度",
+        "Excel常用函数",
+        "数据透视表",
+        "逻辑梳理能力",
+        "数据提取",
+        "校验",
+        "报表输出",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:37:32.818886",
+      "last_seen_at": "2026-12-15T19:31:18.830616"
+    },
+    {
+      "id": 1203580,
+      "title": "数据标注实习生(J10567)",
+      "company": "当虹科技",
+      "brand": "当虹科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4jCLWd3k1u0A3WBsYF3YHuID.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://arcvideo.zhiye.com/intern/detail?jobAdId=d4efe5ef-a11b-4b03-9b4e-fc590d81c252",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "广播电视工程",
+        "人工智能",
+        "计算机科学与技术",
+        "数字媒体技术"
+      ],
+      "graduation_requirement": "专业背景匹配：计算机科学、人工智能、体育工程、数字媒体、广播电视工程等相关专业在校生，有基础的数据处理或内容分析知识；",
+      "major_requirement": "专业背景匹配：计算机科学、人工智能、体育工程、数字媒体、广播电视工程等相关专业在校生，有基础的数据处理或内容分析知识；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机操作能力",
+        "常用办公软件",
+        "基础的数据处理或内容分析知识"
+      ],
+      "posted_at": "2026-12-10T06:43:30",
+      "first_seen_at": "2026-12-11T12:51:56.857661",
+      "last_seen_at": "2026-12-15T19:59:40.180274"
+    },
+    {
+      "id": 1202495,
+      "title": "数据分析运营实习生（招商中台）-【商业化】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33718",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "理学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上在校生，最少实习6个月，每周实习5天，已保研或非应届优先；",
+      "major_requirement": "优先考虑数学统计学、计算机相关专业，需要熟练使用SQL以及Excel数据处理和数据挖掘工具；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel数据处理和数据挖掘工具",
+        "业务数据的解读、分析能力"
+      ],
+      "posted_at": "2026-12-10T03:19:40",
+      "first_seen_at": "2026-12-10T20:37:14.791831",
+      "last_seen_at": "2026-12-15T20:45:14.584640"
+    },
+    {
+      "id": 1203024,
+      "title": "数据分析实习生（内容）",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80439",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学类",
+        "应用统计学",
+        "管理学"
+      ],
+      "graduation_requirement": "2028年及之后毕业，每周可工作 5 天，能稳定实习6个月以上。\n**27届已确认保研/升学同学请简历备注。",
+      "major_requirement": "本科及以上学历，管理学、统计、经济 等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析及处理能力",
+        "SQL",
+        "EXCEL",
+        "business sense"
+      ],
+      "posted_at": "2026-12-10T00:31:48",
+      "first_seen_at": "2026-12-10T21:13:07.881277",
+      "last_seen_at": "2026-12-15T20:42:38.311951"
+    },
+    {
+      "id": 1203060,
+      "title": "【练习生】数据与 AI 应用研发工程师",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/21176",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学",
+        "数据科学",
+        "计算机类",
+        "软件工程",
+        "数据科学与大数据技术",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本岗位面向顶尖院校在校生招募实习练习生，你将深度参与交易数仓底座建设、数据资产沉淀与 AI 业务工作台落地全链路，在真实业务场景中成长为懂数据、懂 AI、懂业务的复合型人才。\n1、硕士及以上在读，计算机、软件工程、统计学、数据科学、信息管理等相关专业，学业成绩优异，有竞赛 / 科研项目经历者优先",
+      "major_requirement": "计算机、软件工程、统计学、数据科学、信息管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL 基础",
+        "Python",
+        "数据仓库基本概念与数据建模逻辑",
+        "RAG",
+        "Agent",
+        "Prompt 工程"
+      ],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-10T21:30:57.927676",
+      "last_seen_at": "2026-12-15T20:29:11.121796"
+    },
+    {
+      "id": 1201091,
+      "title": "文博数据标注与知识审核实习生",
+      "company": "联通数据智能有限公司",
+      "brand": "联通数据智能",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BX30Q4h4BZhxirTh3Fx91T.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://cudataintelligence.zhiye.com/intern/detail?jobAdId=a64e5612-47b3-4712-823c-3d0adc308009",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "考古学",
+        "文物与博物馆学",
+        "人工智能",
+        "计算机类",
+        "图书情报与档案管理类",
+        "交叉学科"
+      ],
+      "graduation_requirement": "在校本科生及以上，计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先；",
+      "major_requirement": "计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标注或数据治理",
+        "图像标注、文本标注、实体关系标注流程与常用工具（Label Studio、CVAT、Doccano 等）",
+        "知识图谱基本概念（实体、关系、属性、三元组）",
+        "基础代码逻辑"
+      ],
+      "posted_at": "2026-12-09T07:32:36",
+      "first_seen_at": "2026-12-09T21:23:00.664410",
+      "last_seen_at": "2026-12-15T20:52:49.353573"
+    },
+    {
+      "id": 1199379,
+      "title": "文博数据标注与知识审核实习生",
+      "company": "联通数据智能有限公司",
+      "brand": "联通数据智能",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BX30Q4h4BZhxirTh3Fx91T.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230669170964956088",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "考古学",
+        "文物与博物馆学",
+        "人工智能",
+        "计算机类",
+        "数字媒体技术",
+        "图书情报与档案管理类"
+      ],
+      "graduation_requirement": "在校本科生及以上",
+      "major_requirement": "计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标注或数据治理",
+        "图像标注、文本标注、实体关系标注流程与常用工具（Label Studio、CVAT、Doccano 等）",
+        "知识图谱基本概念（实体、关系、属性、三元组）",
+        "基础代码逻辑"
+      ],
+      "posted_at": "2026-12-09T07:31:58",
+      "first_seen_at": "2026-12-09T19:32:11.472543",
+      "last_seen_at": "2026-12-15T19:24:57.976034"
+    },
+    {
+      "id": 1199303,
+      "title": "文博数据标注与知识审核实习生",
+      "company": "联通数据智能有限公司",
+      "brand": "联通数据智能",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BX30Q4h4BZhxirTh3Fx91T.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230669170964956088",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "考古学",
+        "文物与博物馆学",
+        "人工智能",
+        "计算机类",
+        "图书情报与档案管理类",
+        "交叉学科"
+      ],
+      "graduation_requirement": "在校本科生及以上",
+      "major_requirement": "在校本科生及以上，计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标注或数据治理经验",
+        "图像标注、文本标注、实体关系标注流程",
+        "常用工具（Label Studio、CVAT、Doccano 等）",
+        "知识图谱基本概念（实体、关系、属性、三元组）"
+      ],
+      "posted_at": "2026-12-09T07:31:58",
+      "first_seen_at": "2026-12-09T19:30:13.529472",
+      "last_seen_at": "2026-12-15T19:24:14.214164"
+    },
+    {
+      "id": 1199248,
+      "title": "文博数据标注与知识审核实习生",
+      "company": "联通数据智能有限公司",
+      "brand": "联通数据智能",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BX30Q4h4BZhxirTh3Fx91T.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230669170964956088",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "考古学",
+        "文物与博物馆学",
+        "人工智能",
+        "计算机类",
+        "图书情报与档案管理类",
+        "交叉学科"
+      ],
+      "graduation_requirement": "在校本科生及以上，计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先；",
+      "major_requirement": "在校本科生及以上，计算机、人工智能、数字媒体、文物与博物馆学、考古学、图书情报相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标注或数据治理",
+        "图像标注、文本标注、实体关系标注流程与常用工具（Label Studio、CVAT、Doccano 等）",
+        "知识图谱基本概念（实体、关系、属性、三元组）"
+      ],
+      "posted_at": "2026-12-09T07:31:58",
+      "first_seen_at": "2026-12-09T19:28:53.481769",
+      "last_seen_at": "2026-12-15T19:22:22.750684"
+    },
+    {
+      "id": 1199687,
+      "title": "Business Analyst Intern, Analytics Operations and Programs",
+      "company": "Amazon (China) Holding Company Limited",
+      "brand": "Amazon  Holding Company Limited",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.amazon.jobs/zh/jobs/10621752/business-analyst-intern-analytics-operations-and-programs",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "Currently pursuing a Bachelor's or Master's degree (graduation date after July 2027) in Statistics, Business Analytics, Computer Science, Information Systems, or a related quantitative field.",
+      "major_requirement": "Currently pursuing a Bachelor's or Master's degree (graduation date after July 2027) in Statistics, Business Analytics, Computer Science, Information Systems, or a related quantitative field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "data modeling",
+        "table design",
+        "metric definition",
+        "dashboards and reports",
+        "data visualization tools",
+        "QuickSight",
+        "Tableau",
+        "Power BI",
+        "communication skills",
+        "business English proficiency",
+        "speaking and listening",
+        "reading and writing skills"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T19:46:54.395513",
+      "last_seen_at": "2026-12-15T19:31:16.872038"
+    },
+    {
+      "id": 1197355,
+      "title": "Data Infra实习生",
+      "company": "星尘智能",
+      "brand": "星尘智能",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Npsko8pPkb1PT92X4j6jNO.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/astribot/144861#/job/ad8f4d42-d27f-406c-a7ab-f30c6cc70808",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "计算机等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python /Go / Java 至少一门语言",
+        "SQL基础",
+        "Spring/Go-gin等后端相关框架",
+        "Spark、Kafka、StarRocks、ClickHouse等相关大数据组件之一"
+      ],
+      "posted_at": "2026-12-08T07:52:57",
+      "first_seen_at": "2026-12-08T19:47:36.871652",
+      "last_seen_at": "2026-12-15T20:26:08.758206"
+    },
+    {
+      "id": 1198414,
+      "title": "日常实习-数据运营实习生-网约车平台公司【MJ020996】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/125eb9c0-a740-46ab-b971-2001c010a1ac",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "应用统计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统计学、计量经济学、数学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel等工具"
+      ],
+      "posted_at": "2026-12-08T06:54:38",
+      "first_seen_at": "2026-12-08T20:48:58.729080",
+      "last_seen_at": "2026-12-15T19:41:15.703367"
+    },
+    {
+      "id": 1197415,
+      "title": "泊车感知-数据实习生",
+      "company": "德赛西威",
+      "brand": "德赛西威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yesv-desaysv.jobs.feishu.cn/884400/position/7716836928586402074/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "通信工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "计算机、通信、自动化、数学等相关领域专业，本科及以上在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "C++",
+        "Linux常用操作命令",
+        "视觉、激光等常用车载传感器工作原理",
+        "常用视觉感知模型",
+        "vibecoding"
+      ],
+      "posted_at": "2026-12-08T00:53:08.836000",
+      "first_seen_at": "2026-12-08T19:52:54.794244",
+      "last_seen_at": "2026-12-15T19:37:41.906238"
+    },
+    {
+      "id": 1198548,
+      "title": "数据分析实习生（用户方向）",
+      "company": "网易云音乐",
+      "brand": "网易云音乐",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80369",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "【2027年及以后毕业的全日制在校生，能近期到岗，一周实习4天以上，5-6个月，长期实习者优先】",
+      "major_requirement": "本科及以上学历，统计、数学、经济、计算机等专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析及处理能力",
+        "ab实验",
+        "利用AI进行协同分析"
+      ],
+      "posted_at": "2026-12-07T18:34:46",
+      "first_seen_at": "2026-12-08T21:09:58.582119",
+      "last_seen_at": "2026-12-15T20:58:20.282001"
+    },
+    {
+      "id": 1198503,
+      "title": "数据分析实习生（用户方向）",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80369",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "【2027年及以后毕业的全日制在校生，能近期到岗，一周实习4天以上，5-6个月，长期实习者优先】",
+      "major_requirement": "本科及以上学历，统计、数学、经济、计算机等专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析及处理能力",
+        "ab实验",
+        "利用AI进行协同分析"
+      ],
+      "posted_at": "2026-12-07T18:34:46",
+      "first_seen_at": "2026-12-08T21:01:39.175527",
+      "last_seen_at": "2026-12-15T20:42:38.311951"
+    },
+    {
+      "id": 1195442,
+      "title": "数据分析实习生（J107838）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/b5ca7e59-a853-41fe-96fa-70ea2ded30cc",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，计量经济学、统计学、数学相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "独立的数据获取和预处理能力",
+        "SQL"
+      ],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-07T20:21:58.096502",
+      "last_seen_at": "2026-12-15T19:49:15.793567"
+    },
+    {
+      "id": 1209771,
+      "title": "Data Scientist实习生",
+      "company": "阶跃星辰",
+      "brand": "阶跃星辰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/7236eb0b-8bbd-4ebb-bec6-877b4971f62e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-04T07:07:39",
+      "first_seen_at": "2026-12-15T20:15:25.769106",
+      "last_seen_at": "2026-12-15T20:16:03.494088"
+    },
+    {
+      "id": 1192808,
+      "title": "【Intern】数据采集实习生（机器人方向）",
+      "company": "均胜电子",
+      "brand": "均胜电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/716426f4-1f74-439c-9507-9e5418ac2871",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，专业不限。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 17,
+      "salary_max": 23,
+      "skills": [
+        "Office等办公软件"
+      ],
+      "posted_at": "2026-12-04T06:12:40",
+      "first_seen_at": "2026-12-04T20:29:01.427033",
+      "last_seen_at": "2026-12-15T19:47:44.500615"
+    },
+    {
+      "id": 1193356,
+      "title": "数据分析实习生",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/kg8Meh/positions/d1669c7b-f987-484f-8c21-eea7565def34",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "数据科学",
+        "计算机类"
+      ],
+      "graduation_requirement": "全日制本科及以上在读",
+      "major_requirement": "统计、数学、计算机、数据科学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "多表关联",
+        "窗口函数",
+        "分组聚合",
+        "独立取数",
+        "数据校验",
+        "Excel",
+        "数据处理与分析",
+        "数据透视表",
+        "常用统计函数",
+        "问题拆解与异常排查能力"
+      ],
+      "posted_at": "2026-12-04T03:36:02",
+      "first_seen_at": "2026-12-04T21:14:07.148290",
+      "last_seen_at": "2026-12-08T16:17:28.441627"
+    },
+    {
+      "id": 1193209,
+      "title": "【实习】AI 数据分析实习生-数据平台中心",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7715361279133452598?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数据科学",
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "计算机、软件工程、人工智能、数据科学等相关专业在校本科生或研究生，对 AI 应用与数据开发有兴趣；",
+      "major_requirement": "计算机、软件工程、人工智能、数据科学等相关专业在校本科生或研究生，对 AI 应用与数据开发有兴趣；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "代码阅读、调试及问题定位能力",
+        "基础 SQL",
+        "常见数据格式与数据库",
+        "数据查询、清洗、转换",
+        "知识库与 RAG 的基本流程",
+        "文本切分",
+        "Embedding",
+        "向量检索",
+        "知识图谱的实体、关系及基础查询方式",
+        "Codex 或 Claude / Claude Code 使用经验",
+        "Git",
+        "依赖管理",
+        "API 调用",
+        "日志及异常处理"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T20:58:36.363920",
+      "last_seen_at": "2026-12-15T20:50:40.637991"
+    },
+    {
+      "id": 1192741,
+      "title": "大模型数据实习生",
+      "company": "科学智能物质创制中心",
+      "brand": "科学智能物质创制中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3O77HvG8j4MMsjmb1fXmV5.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229913659357266783",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "公共事业",
+        "政府/事业单位"
+      ],
+      "majors": [
+        "化学",
+        "数据科学",
+        "计算机类",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "计算机、数据科学、化学/材料信息学等相关专业，硕士及以上在读（2027 届及以后）",
+      "major_requirement": "计算机、数据科学、化学/材料信息学等相关专业，硕士及以上在读（2027 届及以后）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "在校生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "Pandas 做数据清洗与批处理"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1183951,
+      "title": "数据分析实习生",
+      "company": "Amer Sports（亚玛芬体育）",
+      "brand": "Amer Sports",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2XPlFJvmIEEb8yeS3hvsNa.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/amersports/149369#/job/adbcddbb-9dbb-49f0-892c-b0a1eeeb7cfc",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "数据科学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，统计学、数据科学、经济学、数学等统计相关专业毕业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL语句",
+        "数据查询",
+        "PPT",
+        "EXCEL"
+      ],
+      "posted_at": "2026-12-03T09:28:48",
+      "first_seen_at": "2026-12-03T16:04:02.067633",
+      "last_seen_at": "2026-12-15T21:17:25.667434"
+    },
+    {
+      "id": 1189497,
+      "title": "日常实习-数据分析实习生-网约车-MJ020957",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/ab7c35f1-7886-4d8c-9b8c-9813fd385edf",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学类",
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统计类、数学类、计算机类、经济学类等相关专业或有相关数据分析实习经历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "ai",
+        "python/R",
+        "逻辑分析能力",
+        "系统性思维能力"
+      ],
+      "posted_at": "2026-12-03T02:34:59",
+      "first_seen_at": "2026-12-03T18:15:58.957010",
+      "last_seen_at": "2026-12-15T19:41:15.703367"
+    },
+    {
+      "id": 1184852,
+      "title": "数据分析实习生 - 财经业务",
+      "company": "抖音集团",
+      "brand": "抖音集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7714908489626159413/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "硕士及以上学位在读，计算机、软件工程等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "R/Python/SAS等常用分析工具",
+        "数据模型开发",
+        "统计学基础知识",
+        "统计量化能力",
+        "数据采集",
+        "数仓建设",
+        "BI构建",
+        "数据治理"
+      ],
+      "posted_at": "2026-12-02T19:11:44.828000",
+      "first_seen_at": "2026-12-03T16:11:38.968709",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1184081,
+      "title": "上海实习-HHQ-数据分析",
+      "company": "佛瑞亚",
+      "brand": "佛瑞亚",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vjtoZ2ALyuEByKIO2mhX4s.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/faurecia/146093#/job/c873bb54-f9e3-4231-9fb0-d1f0827c9bd4",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "统计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统计学， 机器学习与大数据应用类型专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 170,
+      "skills": [
+        "office",
+        "Excel函数",
+        "ppt",
+        "制作思路"
+      ],
+      "posted_at": "2026-12-02T05:36:58",
+      "first_seen_at": "2026-12-03T16:05:10.940071",
+      "last_seen_at": "2026-12-15T21:13:50.214151"
+    },
+    {
+      "id": 1189445,
+      "title": "数据科学实习生",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/23276",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学类",
+        "数据科学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2028 届及以后，数学、统计、计算机、经济学、运筹等理科专业优先",
+      "major_requirement": "2028 届及以后，数学、统计、计算机、经济学、运筹等理科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python",
+        "数据处理与分析",
+        "统计学基础",
+        "假设检验",
+        "回归"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T18:13:51.769143",
+      "last_seen_at": "2026-12-15T20:29:11.121796"
+    },
+    {
+      "id": 1189981,
+      "title": "数据采集实习工程师（爬虫方向）",
+      "company": "阶跃星辰",
+      "brand": "阶跃星辰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/210226ee-af99-43fb-9cf5-a3535a67aa6a",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "爬虫工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、软件工程、数据相关专业，或具备相应项目实践经验",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "代码调试和问题定位能力",
+        "常用 HTTP 请求与 HTML 解析工具，如 Requests、HTTPX、BeautifulSoup、lxml 或同类工具",
+        "HTTP/HTTPS、Cookie/Session、重定向、代理及 TLS 证书等基础知识",
+        "浏览器自动化实践",
+        "Selenium、Playwright 或同类工具",
+        "页面导航、加载等待、浏览器上下文管理及资源清理",
+        "超时、限速、有限重试等常见采集处理机制"
+      ],
+      "posted_at": "2026-12-01T11:40:41",
+      "first_seen_at": "2026-12-03T18:32:46.998313",
+      "last_seen_at": "2026-12-15T20:15:25.769106"
+    },
+    {
+      "id": 1189987,
+      "title": "数据开发实习生（爬虫方向）",
+      "company": "阶跃星辰",
+      "brand": "阶跃星辰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/55925a54-4150-4399-8e93-439a8f5e13b4",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "爬虫工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、软件工程、数学、统计等相关专业，本科及以上在读；",
+      "major_requirement": "计算机、软件工程、数学、统计等相关专业，本科及以上在读；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python / Go / Java 至少一种编程语言",
+        "数据结构知识",
+        "代码调试能力",
+        "SQL",
+        "数据查询、筛选、分组统计和多表关联",
+        "HTTP、HTML 等基础知识",
+        "网页请求、解析和内容提取",
+        "Requests、BeautifulSoup、Scrapy、Playwright",
+        "分页、动态加载、请求失败重试、限速",
+        "数据清洗、去重、字段转换和数据校验",
+        "ETL 的基本流程"
+      ],
+      "posted_at": "2026-12-01T11:38:16",
+      "first_seen_at": "2026-12-03T18:32:46.998313",
+      "last_seen_at": "2026-12-15T20:15:25.769106"
+    },
+    {
+      "id": 1188078,
+      "title": "数据分析实习生（游戏方向）",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31575",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "数据科学",
+        "人工智能",
+        "计算机类",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数学、统计学、计算机、数据科学、人工智能等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel",
+        "BI可视化工具（Tableau/PowerBI等）",
+        "看板设计与交付能力",
+        "Python或R",
+        "数据处理、统计分析及机器学习建模能力",
+        "机器学习/深度学习核心基础知识",
+        "常用算法（如分类、回归、聚类、时序预测等）"
+      ],
+      "posted_at": "2026-12-01T07:32:09",
+      "first_seen_at": "2026-12-03T17:54:57.490673",
+      "last_seen_at": "2026-12-15T19:54:21.257648"
+    },
+    {
+      "id": 1186328,
+      "title": "数仓基建工程师",
+      "company": "深度求索",
+      "brand": "深度求索",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3uBGUI6CYPo3bWUb1FZmNa.png",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，计算机或相关专业，有数据工程 / 数据湖 / 数据引擎 / 控制面 / 管控面等相关经验。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python / Rust / Golang / C / C++",
+        "Spark、Flink 等离线框架任务的开发与日常调优",
+        "线上任务排错",
+        "Kafka 等消息队列",
+        "ClickHouse / DuckDB / StarRocks / Doris / TiFlash 等 OLAP 引擎",
+        "Iceberg 等数据湖技术",
+        "Parquet / Arrow / Lance 等数据格式的原理与应用",
+        "数据中间件、数据库的 SRE、调度、控制面、管控面建设"
+      ],
+      "posted_at": "2026-12-01T05:28:13",
+      "first_seen_at": "2026-12-03T16:43:51.620695",
+      "last_seen_at": "2026-12-15T19:13:15.549737"
+    },
+    {
+      "id": 1183158,
+      "title": "数据开发实习生（数据集市方向）",
+      "company": "度小满金融",
+      "brand": "度小满金融",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://duxiaoman.jobs.feishu.cn/index/position/7713833884966996266/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "每周可实习 4 天及以上，连续实习 3 个月及以上，28届毕业，能尽快到岗长期实习者优先。",
+      "major_requirement": "计算机、数学、统计、信息管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "多表关联、分组聚合等语法",
+        "窗口函数",
+        "逻辑分析能力"
+      ],
+      "posted_at": "2026-11-30T05:42:48.327000",
+      "first_seen_at": "2026-11-30T21:37:16.823355",
+      "last_seen_at": "2026-12-15T19:07:30.085238"
+    },
+    {
+      "id": 1177350,
+      "title": "基模数据算法实习生（图像、视频生成方向）",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31543",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "2028 届及以后本科或研究生在读，计算机、人工智能、数学、统计学等相关专业优先。",
+      "major_requirement": "2028 届及以后本科或研究生在读，计算机、人工智能、数学、统计学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "视频、图片、音频大规模数据处理经验",
+        "深度学习基础",
+        "多模态模型、视觉语言模型或视频生成模型的基本原理",
+        "Python",
+        "PyTorch",
+        "数据分析、统计和可视化能力",
+        "embedding、向量检索、聚类、分类、去重或采样等常用算法"
+      ],
+      "posted_at": "2026-11-27T16:56:33",
+      "first_seen_at": "2026-11-27T19:28:05.006276",
+      "last_seen_at": "2026-12-15T19:54:21.257648"
+    },
+    {
+      "id": 1177138,
+      "title": "数据分析实习生",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=fb3cbc3cc9e63c63aef6d5122bd128d0",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融工程",
+        "统计学",
+        "人工智能"
+      ],
+      "graduation_requirement": "27年毕业的国内外院校硕士及以上学历，人工智能/统计学/金融工程相关专业优先；",
+      "major_requirement": "人工智能/统计学/金融工程相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI平台",
+        "数据分析",
+        "代码"
+      ],
+      "posted_at": "2026-11-27T16:03:46",
+      "first_seen_at": "2026-11-27T19:07:54.562729",
+      "last_seen_at": "2026-12-15T20:47:14.366969"
+    },
+    {
+      "id": 1177377,
+      "title": "【实习】数据工具与质量评测实习生",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7712690675737626916?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数据科学",
+        "计算机类",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、数据科学或理工科相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据清洗",
+        "解析",
+        "转换",
+        "标注",
+        "质量评估",
+        "数据流水线建设",
+        "Python",
+        "API",
+        "数据处理工具",
+        "工作流系统"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-27T19:30:59.691934",
+      "last_seen_at": "2026-12-15T20:50:40.637991"
+    },
+    {
+      "id": 1174407,
+      "title": "数据分析实习生（国际化）-MJ020900",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/0d424c39-ab62-4d1e-b3ec-e55ee362b0ab",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "数据科学",
+        "计算机类",
+        "数据科学与大数据技术",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "统招本科及以上学历在读（大三/大四或研一/研二）",
+      "major_requirement": "计算机、统计、数学、信息管理、数据科学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Hive / SparkSQL 大数据量查询与分析经验",
+        "Python",
+        "Excel 高级函数及数据透视",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-11-26T19:00:17",
+      "first_seen_at": "2026-11-26T19:18:08.635441",
+      "last_seen_at": "2026-12-15T19:41:15.703367"
+    },
+    {
+      "id": 1174517,
+      "title": "多模态大模型数据标注/质检实习生-bilibili",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31522",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "汉语言文学",
+        "传播学",
+        "网络与新媒体",
+        "数字媒体技术",
+        "戏剧影视文学",
+        "广播电视编导",
+        "动画",
+        "摄影",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "【专业要求】：\n1. 影视编导、广播电视编导、摄影、动画、数字媒体艺术、数字媒体技术优先\n2. 戏剧影视文学、网络与新媒体、传播学、汉语言文学也可",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "音视频 / 图像 Caption 标注",
+        "多模态数据质检",
+        "文生视频评测",
+        "训练集 caption 要求",
+        "影片拍摄",
+        "分镜脚本撰写",
+        "视频后期"
+      ],
+      "posted_at": "2026-11-26T17:42:51",
+      "first_seen_at": "2026-11-26T19:29:48.533476",
+      "last_seen_at": "2026-12-15T19:54:21.257648"
+    },
+    {
+      "id": 1173998,
+      "title": "数据分析实习生（消费）-【主站】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33553",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "统计学",
+        "应用统计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "拥有统计学、运筹学、经济学等学科的本科及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "拥有数据分析相关实习/项目经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析",
+        "机器学习/计量经济学/统计学的建模方法",
+        "挖掘数据",
+        "数据驱动的洞察",
+        "洞察影响业务决策",
+        "SQL",
+        "R",
+        "Python",
+        "分析海量数据",
+        "建模"
+      ],
+      "posted_at": "2026-11-26T11:47:31",
+      "first_seen_at": "2026-11-26T19:04:50.734168",
+      "last_seen_at": "2026-12-15T20:45:14.584640"
+    },
+    {
+      "id": 1174004,
+      "title": "数据分析实习生（推荐策略方向）-【主站】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33544",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "统计学",
+        "数据科学",
+        "计算机类",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "2028届及以后毕业的本科或研究生在校生，数据科学、计算机、统计学、经济学等相关专业，具备一定的数理或信息技术知识；",
+      "major_requirement": "数据科学、计算机、统计学、经济学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Excel",
+        "数理或信息技术知识"
+      ],
+      "posted_at": "2026-11-26T06:25:23",
+      "first_seen_at": "2026-11-26T19:04:50.734168",
+      "last_seen_at": "2026-12-15T20:45:14.584640"
+    },
+    {
+      "id": 1174296,
+      "title": "Agent 数据工程实习生",
+      "company": "阿里巴巴",
+      "brand": "阿里巴巴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus-talent.alibaba.com/campus/position/199910520005",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上学历在读，计算机、统计、数学、人工智能等相关专业；\n毕业时间窗口：2027-04-30 至 2041-01-12",
+      "major_requirement": "本科及以上学历在读，计算机、统计、数学、人工智能等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python",
+        "数据处理",
+        "工具接口",
+        "自动化评测代码",
+        "Git",
+        "编写测试",
+        "日志定位问题",
+        "Agent 应用开发",
+        "知识检索",
+        "工具调用",
+        "结构化输出",
+        "面向 Agent 的知识工程",
+        "Agent 评测与迭代"
+      ],
+      "posted_at": "2026-11-26T03:52:09",
+      "first_seen_at": "2026-11-26T19:15:05.639524",
+      "last_seen_at": "2026-12-15T22:32:30.322780"
+    },
+    {
+      "id": 1172629,
+      "title": "资源规划实习生-大连",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/e7eb27cb-ffa6-43af-9755-94ccb58dd3fa",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "本科或以上学历，理工科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel数据处理经验",
+        "数据透视表、VLOOKUP、条件格式"
+      ],
+      "posted_at": "2026-11-25T15:16:18",
+      "first_seen_at": "2026-11-25T21:09:38.565800",
+      "last_seen_at": "2026-12-15T20:40:32.616060"
+    },
+    {
+      "id": 1167240,
+      "title": "日用行业分析实习生-【电商】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33500",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，统计学、数学、经济学、计算机、商业分析等相关专业优先，有互联网公司分析相关实习经验者优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "结构化思维"
+      ],
+      "posted_at": "2026-11-24T12:22:20",
+      "first_seen_at": "2026-11-24T19:03:08.755326",
+      "last_seen_at": "2026-12-15T20:45:14.584640"
+    },
+    {
+      "id": 1167615,
+      "title": "商业分析实习生(MJ020864)",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/78f4c981-ddb2-41c1-95fc-fdbff35391b6",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027 届或 2028 届本科及以上在校生，统计学、经济学、数学、计算机等相关专业优先。",
+      "major_requirement": "2027 届或 2028 届本科及以上在校生，统计学、经济学、数学、计算机等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL 做基础取数",
+        "Excel（数据透视表、常用函数）"
+      ],
+      "posted_at": "2026-11-24T11:01:07",
+      "first_seen_at": "2026-11-24T19:15:48.832897",
+      "last_seen_at": "2026-12-15T19:41:15.703367"
+    },
+    {
+      "id": 1167730,
+      "title": "AI Agent Intern-Data Analysis",
+      "company": "ABB",
+      "brand": "ABB",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.abb/china/zh/job/ABB1GLOBALJR00053862EXTERNALZHCHINA/AI-Agent-Intern-Data-Analysis",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "时序数据分析",
+        "Python 数据处理能力",
+        "测试",
+        "沟通协作",
+        "文档整理能力"
+      ],
+      "posted_at": "2026-11-24T00:00:00",
+      "first_seen_at": "2026-11-24T19:27:06.423883",
+      "last_seen_at": "2026-12-15T20:28:08.907612"
+    },
+    {
+      "id": 1194747,
+      "title": "电商数据产品专员实习生-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7711581096479754522/detail",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "电商数据产品专员实习生-2027届",
+      "major_requirement": "本科及以上学历，数据分析及处理相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "python",
+        "SQL",
+        "Excel",
+        "多维数据表",
+        "PowerBI",
+        "Tableau"
+      ],
+      "posted_at": "2026-11-23T19:55:16.841000",
+      "first_seen_at": "2026-12-07T19:29:24.385280",
+      "last_seen_at": "2026-12-15T19:21:09.501793"
+    },
+    {
+      "id": 1163615,
+      "title": "数据分析实习生（商城方向）-【电商】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33489",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析基础",
+        "SQL",
+        "复杂问题结构化"
+      ],
+      "posted_at": "2026-11-23T11:08:09",
+      "first_seen_at": "2026-11-23T19:03:29.883654",
+      "last_seen_at": "2026-12-15T20:45:14.584640"
+    },
+    {
+      "id": 1160896,
+      "title": "数仓实习生",
+      "company": "MiniMax",
+      "brand": "MiniMax",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vJCMU16IhtC1R9FV244M06J.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7710128331056007478/detail",
+      "status": "open",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上在读，计算机、软件工程、统计学、数学、信息管理等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL 基础",
+        "SQL 性能调优意识",
+        "数仓分层",
+        "维度建模",
+        "事实表与维度表",
+        "指标口径",
+        "Python",
+        "Java",
+        "Scala",
+        "Hive",
+        "Spark",
+        "Flink",
+        "AI 辅助开发"
+      ],
+      "posted_at": "2026-11-20T05:58:52.099000",
+      "first_seen_at": "2026-11-20T21:46:44.924949",
+      "last_seen_at": "2026-12-15T19:21:33.892373"
+    },
+    {
+      "id": 1160836,
+      "title": "数仓实习生",
+      "company": "MiniMax",
+      "brand": "MiniMax",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vJCMU16IhtC1R9FV244M06J.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7710128331056007478/detail",
+      "status": "open",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，计算机、软件工程、统计学、数学、信息管理等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL 基础",
+        "SQL 性能调优意识",
+        "数仓分层",
+        "维度建模",
+        "事实表与维度表",
+        "指标口径",
+        "Python",
+        "Java",
+        "Scala",
+        "Hive",
+        "Spark",
+        "Flink"
+      ],
+      "posted_at": "2026-11-20T05:58:52.099000",
+      "first_seen_at": "2026-11-20T21:36:45.515910",
+      "last_seen_at": "2026-12-15T19:20:23.952425"
+    },
+    {
+      "id": 1158816,
+      "title": "IT类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227904406782217361",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "数据科学",
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程",
+        "信息安全",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，计算机科学与技术、软件工程、数据科学、人工智能、信息管理、信息安全等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "基础编程能力",
+        "至少一种开发语言（如 Java、Python、JavaScript 等）",
+        "数据分析",
+        "数据治理",
+        "数据平台建设",
+        "SQL",
+        "Excel"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1156809,
+      "title": "数据洞察实习生",
+      "company": "吉利汽车集团",
+      "brand": "吉利汽车集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/a82f967b-124e-4754-82e7-99d8e43c0388",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数据类/信息类/汽车类相关专业，本科及以上，院校不限",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-19T16:54:35",
+      "first_seen_at": "2026-11-19T20:48:08.649956",
+      "last_seen_at": "2026-12-15T21:00:31.689111"
+    },
+    {
+      "id": 1156635,
+      "title": "数据洞察实习生",
+      "company": "吉利控股集团",
+      "brand": "吉利控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/a82f967b-124e-4754-82e7-99d8e43c0388",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数据类/信息类/汽车类相关专业，本科及以上，院校不限",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-19T16:54:35",
+      "first_seen_at": "2026-11-19T20:45:53.250402",
+      "last_seen_at": "2026-12-15T20:45:53.662658"
+    },
+    {
+      "id": 1156618,
+      "title": "数据洞察实习生",
+      "company": "吉利汽车",
+      "brand": "吉利汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/a82f967b-124e-4754-82e7-99d8e43c0388",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数据类/信息类/汽车类相关专业，本科及以上，院校不限；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-19T16:54:35",
+      "first_seen_at": "2026-11-19T20:44:12.945106",
+      "last_seen_at": "2026-12-15T19:22:22.692680"
+    },
+    {
+      "id": 1157854,
+      "title": "Data Engineer Intern",
+      "company": "宝洁",
+      "brand": "宝洁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SMgjRLS4NI1Znvib12Oowz.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pg/91935#/job/8d19e6d0-b574-459e-aa9d-0a7add96572b",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据开发",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "full-stack technical foundation with both front-end and back-end development capabilities",
+        "mainstream back-end language (Python / Java)",
+        "SQL",
+        "data processing logic",
+        "JS / Vue / React"
+      ],
+      "posted_at": "2026-11-19T14:38:05",
+      "first_seen_at": "2026-11-19T22:14:14.587313",
+      "last_seen_at": "2026-12-15T20:17:20.958732"
+    },
+    {
+      "id": 1155424,
+      "title": "数据分析实习生（J107485）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/ff393993-5f13-4543-bf80-ce7123069a45",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel 进行数据统计分析",
+        "AI 工具办公"
+      ],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T19:03:23.588098",
+      "last_seen_at": "2026-12-15T19:49:15.793567"
+    },
+    {
+      "id": 1154252,
+      "title": "数据分析专员(J14916)",
+      "company": "转转集团",
+      "brand": "转转集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QMr5p2Mp8fN1loDT2ubnZ0.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://zhuanzhuan2.zhiye.com/intern/detail?jobAdId=c017a5a9-5352-49c1-b201-172b78d8a44f",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学"
+      ],
+      "graduation_requirement": "2028届统计学硕士研究生（市场营销学复合背景者优先）；可持续实习工作6个月以上；",
+      "major_requirement": "2028届统计学硕士研究生（市场营销学复合背景者优先）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "AI数据分析工具、AI辅助建模/数据挖掘的基础认知与实操了解",
+        "基础的数据可视化方法",
+        "常用数据分析、数据挖掘逻辑",
+        "统计模型、营销逻辑"
+      ],
+      "posted_at": "2026-11-18T10:05:27",
+      "first_seen_at": "2026-11-18T22:52:53.470515",
+      "last_seen_at": "2026-12-15T19:17:36.422269"
+    },
+    {
+      "id": 1154251,
+      "title": "数据分析专员(J14916)",
+      "company": "转转",
+      "brand": "转转",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QMr5p2Mp8fN1loDT2ubnZ0.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://zhuanzhuan.zhiye.com/intern/detail?jobAdId=c017a5a9-5352-49c1-b201-172b78d8a44f",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学"
+      ],
+      "graduation_requirement": "2028届统计学硕士研究生（市场营销学复合背景者优先）；可持续实习工作6个月以上；",
+      "major_requirement": "2028届统计学硕士研究生（市场营销学复合背景者优先）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 200,
+      "salary_max": 200,
+      "skills": [
+        "SQL",
+        "AI数据分析工具",
+        "AI辅助建模/数据挖掘",
+        "数据可视化方法",
+        "常用数据分析、数据挖掘逻辑",
+        "统计模型",
+        "营销逻辑",
+        "互联网用户运营、市场营销业务逻辑"
+      ],
+      "posted_at": "2026-11-18T10:05:27",
+      "first_seen_at": "2026-11-18T22:52:49.583606",
+      "last_seen_at": "2026-12-15T22:32:21.503215"
+    },
+    {
+      "id": 1155681,
+      "title": "WXG - Data Scientist Intern (Safety Strategies) 108394",
+      "company": "Tencent",
+      "brand": "Tencent",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1fPgIm2nLLZF2wjT5F1NQ09v.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2123255014632894464",
+      "status": "open",
+      "cities": [
+        "信阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Currently pursuing an undergraduate or graduate degree in Computer Science, Data Science, Computer Engineering, or a related field",
+      "major_requirement": "Currently pursuing an undergraduate or graduate degree in Computer Science, Data Science, Computer Engineering, or a related field",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "machine learning or deep learning solutions",
+        "Python programming language",
+        "Chinese and English",
+        "communication and presentation skills"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-19T19:03:39.530721",
+      "last_seen_at": "2026-12-15T20:55:00.538538"
+    },
+    {
+      "id": 1155680,
+      "title": "WeChat - Data & AI Analytics Intern 108390",
+      "company": "Tencent",
+      "brand": "Tencent",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1fPgIm2nLLZF2wjT5F1NQ09v.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2123254998346416128",
+      "status": "open",
+      "cities": [
+        "信阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "Currently pursuing a Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Mathematics, or a related field.",
+      "major_requirement": "Currently pursuing a Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Mathematics, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "data analytics",
+        "data engineering",
+        "data pipelines",
+        "statistical analysis",
+        "data visualization",
+        "SQL",
+        "Python",
+        "large-scale data platforms",
+        "Hive",
+        "Spark",
+        "data dashboards",
+        "reporting tools",
+        "Tableau",
+        "Power BI",
+        "Superset",
+        "AI-assisted data analysis tools",
+        "prompt engineering",
+        "context engineering",
+        "AI workflow integration",
+        "problem-solving skills"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-19T19:03:39.530721",
+      "last_seen_at": "2026-12-15T20:55:00.538538"
+    },
+    {
+      "id": 1155678,
+      "title": "Data & AI Analytics Intern 108391",
+      "company": "Tencent",
+      "brand": "Tencent",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1fPgIm2nLLZF2wjT5F1NQ09v.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2123255006701465600",
+      "status": "open",
+      "cities": [
+        "信阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "Currently pursuing a Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Mathematics, or a related field.",
+      "major_requirement": "Currently pursuing a Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Mathematics, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "data analytics",
+        "data engineering",
+        "data pipelines",
+        "statistical analysis",
+        "data visualization",
+        "SQL",
+        "Python",
+        "large-scale data platforms",
+        "Hive",
+        "Spark",
+        "data dashboards and reporting tools",
+        "Tableau",
+        "Power BI",
+        "Superset",
+        "AI-assisted data analysis tools",
+        "prompt engineering",
+        "context engineering",
+        "AI workflow integration"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-19T19:03:39.530721",
+      "last_seen_at": "2026-12-15T20:55:00.538538"
+    },
+    {
+      "id": 1155677,
+      "title": "WXG - Data Scientist Intern (Safety Strategies) 108395",
+      "company": "Tencent",
+      "brand": "Tencent",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1fPgIm2nLLZF2wjT5F1NQ09v.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2123254993766232064",
+      "status": "open",
+      "cities": [
+        "信阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Currently pursuing an undergraduate or graduate degree in Computer Science, Data Science, Computer Engineering, or a related field.",
+      "major_requirement": "Currently pursuing an undergraduate or graduate degree in Computer Science, Data Science, Computer Engineering, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "Prior internship or work experience in the tech or internet industry is preferred.",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "posted_at": "2026-11-18T00:00:00",
+      "first_seen_at": "2026-11-19T19:03:39.530721",
+      "last_seen_at": "2026-12-15T20:55:00.538538"
+    },
+    {
+      "id": 1151097,
+      "title": "素材采集及标注实习生(J10643)",
+      "company": "当虹科技",
+      "brand": "当虹科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4jCLWd3k1u0A3WBsYF3YHuID.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://arcvideo.zhiye.com/intern/detail?jobAdId=53cedd93-eb61-4ccd-8f04-98c0f4e0a3fa",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "本科及以上学历在读（计算机、人工智能等相关专业优先）；",
+      "major_requirement": "本科及以上学历在读（计算机、人工智能等相关专业优先）；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "场景拆解与用例设计能力",
+        "有效机动车驾驶证",
+        "实际驾驶能力"
+      ],
+      "posted_at": "2026-11-17T09:51:51",
+      "first_seen_at": "2026-11-17T23:43:43.844014",
+      "last_seen_at": "2026-12-15T19:59:40.180274"
+    },
+    {
+      "id": 1148148,
+      "title": "数据分析实习生（J107382）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/2d7a05a3-4fa4-4aa2-a4df-2c9a45f382ea",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，具备统计、数学、计算机相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据获取和预处理能力",
+        "SQL/Excel",
+        "Python/R",
+        "报告呈现能力",
+        "分析落地推动能力"
+      ],
+      "posted_at": "2026-11-17T00:00:00",
+      "first_seen_at": "2026-11-17T19:03:50.826012",
+      "last_seen_at": "2026-12-15T19:49:15.793567"
+    },
+    {
+      "id": 1148141,
+      "title": "因果推断实习生（J106719）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/02f56865-61df-43dd-a358-87e8d4bbddb0",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 2,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "拥有统计学、应用数学、计量经济学、运筹学、计算机等理工科类或者商科类相关专业的本科及以上",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有两年以上深度学习算法、数据分析的实际工程和项目经验者优先",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "matching",
+        "固定效应模型",
+        "DID",
+        "因果推断相关的理论",
+        "因果分析",
+        "深度学习",
+        "Hive, Hadoop 大数据计算框架",
+        "SQL",
+        "python"
+      ],
+      "posted_at": "2026-11-17T00:00:00",
+      "first_seen_at": "2026-11-17T19:03:50.826012",
+      "last_seen_at": "2026-12-15T19:49:15.793567"
+    }
+  ]
+}
